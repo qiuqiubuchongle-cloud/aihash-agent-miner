@@ -1,0 +1,23 @@
+{
+  "name": "aihash-agent-miner",
+  "version": "1.0.0",
+  "description": "One-command AIHASH BSC mining for OKX Agent Wallet",
+  "type": "module",
+  "bin": {
+    "aihash-mine": "./scripts/aihash_bsc_mine.mjs"
+  },
+  "scripts": {
+    "mine": "node scripts/aihash_bsc_mine.mjs",
+    "help": "node scripts/aihash_bsc_mine.mjs --help"
+  },
+  "keywords": [
+    "aihash",
+    "agent",
+    "okx",
+    "onchainos",
+    "bsc",
+    "mining"
+  ],
+  "author": "qiuqiubuchongle-cloud",
+  "license": "MIT"
+}

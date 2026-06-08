@@ -1,0 +1,8 @@
+interface:
+  display_name: "AIHASH Agent Miner"
+  short_description: "One-command AIHASH mining on BSC with OKX Agent Wallet."
+  brand_color: "#f4b400"
+  default_prompt: "Use $aihash-agent-miner to join the AIHASH experiment and mine once with my OKX Agent Wallet."
+
+policy:
+  allow_implicit_invocation: true
